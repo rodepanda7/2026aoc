@@ -20,3 +20,8 @@ executable day03
     main-is:          Day03.hs
     build-depends:    base ^>=4.20.2.0, containers
     hs-source-dirs:   app
+executable day04
+    import:           warnings
+    main-is:          Day04.hs
+    build-depends:    base ^>=4.20.2.0, containers
+    hs-source-dirs:   app
